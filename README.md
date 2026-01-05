@@ -66,6 +66,7 @@ The models were trained using an **Adam Optimizer** ($LR=1e-4$) and a **ReduceLR
 ---
 
 ## 📂 Project Structure
+* **🚀 [Access Trained Model Weights (.pt) Here](https://drive.google.com/drive/folders/1-tCKwqK0KfxBvPlsWljgO_wVz4fKPlWi?usp=sharing)**
 ```text
 ├── LungSight_Main.ipynb    # Full training & ensemble pipeline
 ├── efficientnet_b0_best.pt # Optimized weights for EfficientNet
